@@ -10,3 +10,7 @@ The AccountApi was founded by a community member, frogocomics to ensure a solid 
 
 This api is currently in a new early phase of development and therefore unusable, but the development progress has been fast with the help of the **SpongePowered** community! If you are interested in helping, we encourage you to read the **Contributing** page on this wiki and follow the guidelines and conventions.
 ___
+**Contributors**
+_Thanks to all those who contributed!_
+**-** frogocomics
+**-** deathcap
